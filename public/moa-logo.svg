@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <clipPath id="circle-clip">
+      <circle cx="100" cy="100" r="95" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#circle-clip)">
+    <!-- Top Yellow Striped Section -->
+    <rect x="0" y="0" width="200" height="75" fill="#F4C430" />
+    <line x1="0" y1="12" x2="200" y2="12" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="0" y1="26" x2="200" y2="26" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="0" y1="40" x2="200" y2="40" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="0" y1="54" x2="200" y2="54" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="0" y1="68" x2="200" y2="68" stroke="#FFFFFF" stroke-width="4" />
+
+    <!-- Middle Green Diagonal Striped Section -->
+    <polygon points="-10,65 210,35 210,140 -10,120" fill="#008744" />
+    <line x1="-10" y1="78" x2="210" y2="48" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="-10" y1="92" x2="210" y2="62" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="-10" y1="106" x2="210" y2="76" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="-10" y1="120" x2="210" y2="90" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="-10" y1="134" x2="210" y2="104" stroke="#FFFFFF" stroke-width="4" />
+
+    <!-- Bottom Blue Striped Section -->
+    <polygon points="-10,118 210,138 210,210 -10,210" fill="#00579E" />
+    <line x1="0" y1="132" x2="200" y2="150" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="0" y1="146" x2="200" y2="164" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="0" y1="160" x2="200" y2="178" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="0" y1="174" x2="200" y2="192" stroke="#FFFFFF" stroke-width="4" />
+    <line x1="0" y1="188" x2="200" y2="206" stroke="#FFFFFF" stroke-width="4" />
+  </g>
+</svg>

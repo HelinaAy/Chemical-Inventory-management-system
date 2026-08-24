@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <g fill="none" stroke="#006837" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Wheat Stalk -->
+    <path d="M100,10 L100,110" stroke-width="4" />
+    <!-- Wheat grains left & right -->
+    <path d="M100,15 C90,10 85,25 100,30 C115,25 110,10 100,15 Z" fill="#006837" stroke-width="1" />
+    <path d="M100,30 C88,25 82,42 100,47 C118,42 112,25 100,30 Z" fill="#006837" stroke-width="1" />
+    <path d="M100,47 C86,42 80,60 100,65 C120,60 114,42 100,47 Z" fill="#006837" stroke-width="1" />
+
+    <!-- Plow / Hoe Handle -->
+    <path d="M60,110 L100,50 L140,80" stroke-width="3" />
+
+    <!-- Bull Silhouette -->
+    <path d="M125,75 C135,65 155,60 165,72 C170,80 160,95 145,98 C135,100 120,95 125,75 Z" fill="#006837" />
+    <!-- Bull Horns -->
+    <path d="M130,70 C125,55 130,45 138,52 M150,65 C155,50 165,42 168,55" stroke-width="3" />
+
+    <!-- Branch with Leaves and Coffee Berries -->
+    <path d="M65,130 C80,120 120,135 150,125" stroke-width="3" />
+    <circle cx="75" cy="135" r="5" fill="#006837" />
+    <circle cx="85" cy="138" r="5" fill="#006837" />
+    <circle cx="95" cy="133" r="5" fill="#006837" />
+
+    <!-- Branch Leaves -->
+    <path d="M110,130 Q125,115 135,128 Q120,135 110,130 Z" fill="#006837" />
+    <path d="M130,127 Q145,112 155,125 Q140,132 130,127 Z" fill="#006837" />
+  </g>
+
+  <!-- Typography -->
+  <text x="100" y="170" font-family="sans-serif" font-size="9" font-weight="bold" fill="#006837" text-anchor="middle" letter-spacing="0.5">
+    ETHIOPIAN INSTITUTE OF
+  </text>
+  <text x="100" y="183" font-family="sans-serif" font-size="9" font-weight="bold" fill="#006837" text-anchor="middle" letter-spacing="0.5">
+    AGRICULTURE RESEARCH
+  </text>
+  <text x="100" y="225" font-family="sans-serif" font-size="36" font-weight="900" fill="#006837" text-anchor="middle" letter-spacing="1">
+    EIAR
+  </text>
+</svg>

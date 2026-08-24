@@ -1,0 +1,8 @@
+{
+  "name": "Remix Chemical Inventory Management System (CIMS)",
+  "description": "Government Laboratory Chemical Inventory Management System for chemical tracking, stock IN/OUT control, expiry and low stock monitoring, user bulk management, and role-based access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
